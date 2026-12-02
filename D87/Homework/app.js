@@ -188,7 +188,7 @@ function səbətdənSil(indeks){
 }
 
 səbətiTəmizləBtn.addEventListener("click",()=>{
-    if(səbətSiyahısı===0){
+    if(səbətSiyahısı.length===0){
         alert("Səbətiniz onsuz da boşdur !");
         return;
     }
