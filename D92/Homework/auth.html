@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBrand - Giriş və Qeydiyyat</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+
+        <!-- GİRİŞ FORMASI (İlk açılanda bu görünəcək) -->
+        <div class="card shadow-lg p-4 form-box" id="girisKarti">
+            <h2 class="text-center text-success mb-4 fw-bold">Giriş ekranı</h2>
+
+            <form id="girisFormasi">
+                <div class="mb-3">
+                    <label class="form-label text-muted">Emailiniz:</label>
+                    <input type="email" id="loginEmail" class="form-control" placeholder="Məs: admin@mail.com" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-muted">Şifrəniz:</label>
+                    <input type="password" id="loginSifre" class="form-control" placeholder="Şifrənizi yazın" required>
+                </div>
+
+                <!-- Keçən login dərsindən öyrəndiyimiz: Şifrəni göstər -->
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="sifreniGoster">
+                    <label class="form-check-label" for="sifreniGoster">Şifrəni göstər</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 fw-bold">Daxil Ol</button>
+            </form>
+
+            <p class="text-center mt-3 mb-0">
+                Hesabınız yoxdur?
+                <button id="qeydiyyataKecBtn" class="btn btn-link p-0">Qeydiyyatdan keçin</button>
+            </p>
+        </div>
+
+        <!-- QEYDİYYAT FORMASI (Başlanğıcda d-none ilə gizlidir) -->
+        <div class="card shadow-lg p-4 form-box d-none" id="qeydiyyatKarti">
+            <h2 class="text-center text-primary mb-4 fw-bold">Qeydiyyat Ekranı</h2>
+
+            <form id="qeydiyyatFormasi">
+                <div class="mb-3">
+                    <label class="form-label text-muted">Adınız:</label>
+                    <input type="text" id="adGiris" class="form-control" placeholder="Məs: Ayxan" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-muted">Emailiniz:</label>
+                    <input type="email" id="emailGiris" class="form-control" placeholder="ayxan@mail.com" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-muted">Şifrəniz:</label>
+                    <input type="password" id="sifreGiris" class="form-control" placeholder="Ən az 6 simvol" minlength="6" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-muted">Şifrəni Təkrarla:</label>
+                    <input type="password" id="sifreTekrar" class="form-control" placeholder="Şifrəni yenidən yazın" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-muted">Yaşınız:</label>
+                    <input type="number" id="yasGiris" class="form-control" placeholder="Məs: 18" required>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100 fw-bold">Qeydiyyatdan Keç</button>
+            </form>
+
+            <p class="text-center mt-3 mb-0">
+                Artıq hesabınız var?
+                <button id="giriseKecBtn" class="btn btn-link p-0">Giriş edin</button>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Mağazanın app.js faylı ilə qarışmasın deyə auth.js bağlayırıq -->
+    <script src="./auth.js"></script>
+</body>
+</html>

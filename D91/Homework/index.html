@@ -15,21 +15,39 @@
     <a class="navbar-brand fw-bold fs-4" href="#">MyBrand <i class="fa-solid fa-store"></i></a>
 
     <div class="d-flex align-items-center gap-3">
-        <span id="xoşGəldinMesajı" class="text-light fw-bold"></span>
-        <button id="idarəEtBtn" class="btn btn-info">Məhsulları idarə et</button>
-        <button id="məhsullarBtn" class="btn btn-outline-light">Məhsullar</button>
-        <button id="əlavəEtBtn" class="btn btn-success">Məhsul Əlavə Et</button>
-        <button id="gələnSifarişlərBtn" class="btn btn-primary">Gələn sifarişlər</button>
-        <button id="sifarişlərimBtn" class="btn btn-outline-warning">Sifarişlərim</button>
+    <!-- Kimin daxil olduğunu göstərən yazı -->
+    <span id="xoşGəldinMesajı" class="text-light fw-bold"></span>
 
+    <!-- Burada ekranlar arası keçid olacaq -->
+    <button id="idarəEtBtn" class="btn btn-info">
+        <i class="fa-solid fa-sliders"></i> Məhsulları idarə et</button>
+
+    <button id="məhsullarBtn" class="btn btn-outline-light">
+        <i class="fa-solid fa-store"></i> Məhsullar</button>
+
+    <button id="əlavəEtBtn" class="btn btn-success">
+        <i class="fa-solid fa-cart-plus"></i> Məhsul əlavə et</button>
+
+    <button id="gələnSifarişlərBtn" class="btn btn-primary">
+        <i class="fa-solid fa-clipboard-list"></i> Gələn sifarişlər</button>
+
+    <button id="sifarişlərimBtn" class="btn btn-outline-warning">
+        <i class="fa-solid fa-boxes-stacked"></i> Sifarişlərim</button>
+    <!-- Səbət düyməsi olacaq: position-relative verəcəyik ki, üstündəki rəqəm küncdə dayansın -->
 
     <button id="səbətBtn" class="btn btn-warning position-relative fw-bold">
-        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-cart-shopping"></i>Səbət
+
+        <!-- Səbətdəki məhsul sayını göstərən qırmızı dairə -->
         <span id="səbətSayı" class="səbət-nişanı">0</span>
     </button>
-    <!-- Çıxış düyməsi -->
-    <button id="çıxışDüyməsi" class="btn btn-outline-danger">Çıxış</button>
+
+    <!-- Hesabdan çıxış düyməsi -->
+    <button id="çıxışDüyməsi" class="btn btn-outline-danger">
+        <i class="fa-solid fa-right-from-bracket"></i> Çıxış</button>
     </div>
+
+
     </nav>
 
 <div class="əsas-container">
